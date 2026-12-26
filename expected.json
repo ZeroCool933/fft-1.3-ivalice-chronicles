@@ -1,0 +1,13 @@
+{
+ "inputs": {
+  "disc": "29e63bb6d2e7b842fe87f7c0ee03b7076681c34bcc47095cca27ec53236bf4f9",
+  "patch": "2d0deb53e4695978a84504de613fbec5da9e36820c168459c2e9fb261d917cef",
+  "FFT_enhanced.exe": "937233f7fe76182a665c487c8802f5cec6662ddd09967e87cd09fb146fc6b5d5",
+  "FFT_classic.exe": "7cfcd294830b315248114c42f14ac7b1a2f35ba835c0cef8314d480601d15a9f"
+ },
+ "outputs": {
+  "fft13.dat": "35f6e9892c0cb07eaab220cd65b03e1d8f49b7444a445f0314697cebfa0eb1e7",
+  "fft13e.dat": "1696e905eac57e9ec7c852057e13807d9bd94a359bb6e8540bd1a877cf759ab5",
+  "data/enhanced/0012.pac": "5d4865b8ca2a03891ea283f2ec2850ab5b670bd29b7320b36febbab5ae194809"
+ }
+}

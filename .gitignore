@@ -1,0 +1,11 @@
+work/
+dist/
+__pycache__/
+*.bin
+*.cue
+*.ppf
+*.dat
+*.pac
+*.dll
+*.exe
+*.log
